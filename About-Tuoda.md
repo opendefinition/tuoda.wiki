@@ -4,4 +4,15 @@ Tuoda is a tool to sift through log files and put content in a graph database. B
 
 ## About the name
 
-Tuoda is named after the Finnish word Tuoda, which means ""
+Tuoda is named after the Finnish word Tuoda, which means:
+
+* bring
+* import
+* get
+* carry
+* bring back
+* inject
+* earn
+* win
+
+Coincidentally, these are also the best description of Tuoada and what it is meant to achieve. Why the Finnish name? It's about ancestry. Really.
